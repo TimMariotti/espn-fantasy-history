@@ -21,14 +21,14 @@
           "display_name": "echo36c"
         }
       ],
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
       "ties": 0,
-      "points_for": 1428.6799999999998,
-      "points_against": 1312.14,
+      "points_for": 1571.4399999999998,
+      "points_against": 1399.68,
       "standing": 2,
       "final_standing": 0,
-      "playoff_pct": 91.55,
+      "playoff_pct": 100.0,
       "logo_url": "https://g.espncdn.com/s/ffllm/logos/CoachGruden-ChipWass/gruden-06.svg",
       "division_id": 0,
       "division_name": "ZLPII",
@@ -102,8 +102,8 @@
         {
           "week": 12,
           "opponent_id": 3,
-          "score": 0.0,
-          "outcome": "U"
+          "score": 142.76,
+          "outcome": "W"
         },
         {
           "week": 13,
@@ -132,13 +132,13 @@
         }
       ],
       "wins": 5,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "points_for": 1471.38,
-      "points_against": 1331.96,
+      "points_for": 1592.14,
+      "points_against": 1521.42,
       "standing": 7,
       "final_standing": 0,
-      "playoff_pct": 48.975,
+      "playoff_pct": 37.225,
       "logo_url": "https://g.espncdn.com/lm-static/logo-packs/ffl/1stStringAllStars-SportsManias-RB/walker-01.svg",
       "division_id": 0,
       "division_name": "ZLPII",
@@ -212,8 +212,8 @@
         {
           "week": 12,
           "opponent_id": 9,
-          "score": 0.0,
-          "outcome": "U"
+          "score": 120.76,
+          "outcome": "L"
         },
         {
           "week": 13,
@@ -242,13 +242,13 @@
         }
       ],
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "ties": 0,
-      "points_for": 1202.8799999999999,
-      "points_against": 1465.94,
+      "points_for": 1290.4199999999998,
+      "points_against": 1608.7,
       "standing": 10,
       "final_standing": 0,
-      "playoff_pct": 0.42500000000000004,
+      "playoff_pct": 0.0,
       "logo_url": "https://api.deepai.org/job-view-file/738b7cbf-5364-48a5-a155-62f5c88dc1a0/outputs/output.jpg",
       "division_id": 0,
       "division_name": "ZLPII",
@@ -322,8 +322,8 @@
         {
           "week": 12,
           "opponent_id": 1,
-          "score": 0.0,
-          "outcome": "U"
+          "score": 87.54,
+          "outcome": "L"
         },
         {
           "week": 13,
@@ -352,13 +352,13 @@
         }
       ],
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "points_for": 1328.16,
-      "points_against": 1319.16,
-      "standing": 5,
+      "points_for": 1460.92,
+      "points_against": 1506.82,
+      "standing": 6,
       "final_standing": 0,
-      "playoff_pct": 73.075,
+      "playoff_pct": 68.65,
       "logo_url": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/24f49f00-a339-11f0-b1c3-bf61c28fbeb9",
       "division_id": 0,
       "division_name": "ZLPII",
@@ -432,8 +432,8 @@
         {
           "week": 12,
           "opponent_id": 7,
-          "score": 0.0,
-          "outcome": "U"
+          "score": 132.76,
+          "outcome": "L"
         },
         {
           "week": 13,
@@ -461,14 +461,14 @@
           "display_name": "Zachisgod4"
         }
       ],
-      "wins": 6,
+      "wins": 7,
       "losses": 5,
       "ties": 0,
-      "points_for": 1307.7,
-      "points_against": 1319.14,
-      "standing": 6,
+      "points_for": 1437.44,
+      "points_against": 1443.7,
+      "standing": 4,
       "final_standing": 0,
-      "playoff_pct": 70.25,
+      "playoff_pct": 90.75,
       "logo_url": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/6a44c300-a874-11f1-b3fa-cd9add676ca8",
       "division_id": 0,
       "division_name": "ZLPII",
@@ -542,8 +542,8 @@
         {
           "week": 12,
           "opponent_id": 8,
-          "score": 0.0,
-          "outcome": "U"
+          "score": 129.74,
+          "outcome": "W"
         },
         {
           "week": 13,
@@ -572,13 +572,13 @@
         }
       ],
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "points_for": 1446.0199999999998,
-      "points_against": 1422.48,
-      "standing": 4,
+      "points_for": 1557.1799999999998,
+      "points_against": 1535.32,
+      "standing": 5,
       "final_standing": 0,
-      "playoff_pct": 80.675,
+      "playoff_pct": 73.675,
       "logo_url": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/679b0ee0-a37d-11f0-afb5-e14f006a2a34",
       "division_id": 0,
       "division_name": "ZLPII",
@@ -652,8 +652,8 @@
         {
           "week": 12,
           "opponent_id": 10,
-          "score": 0.0,
-          "outcome": "U"
+          "score": 111.16,
+          "outcome": "L"
         },
         {
           "week": 13,
@@ -681,14 +681,14 @@
           "display_name": "pmdy"
         }
       ],
-      "wins": 3,
+      "wins": 4,
       "losses": 8,
       "ties": 0,
-      "points_for": 1237.94,
-      "points_against": 1413.08,
+      "points_for": 1425.6000000000001,
+      "points_against": 1545.84,
       "standing": 9,
       "final_standing": 0,
-      "playoff_pct": 0.75,
+      "playoff_pct": 3.025,
       "logo_url": "https://g.espncdn.com/lm-static/logo-packs/ffl/OldeTymeFootball-AndrewJanik/Warriors_09.svg",
       "division_id": 0,
       "division_name": "ZLPII",
@@ -762,8 +762,8 @@
         {
           "week": 12,
           "opponent_id": 4,
-          "score": 0.0,
-          "outcome": "U"
+          "score": 187.66,
+          "outcome": "W"
         },
         {
           "week": 13,
@@ -792,13 +792,13 @@
         }
       ],
       "wins": 5,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "points_for": 1424.84,
-      "points_against": 1449.88,
+      "points_for": 1549.3999999999999,
+      "points_against": 1579.62,
       "standing": 8,
       "final_standing": 0,
-      "playoff_pct": 48.975,
+      "playoff_pct": 26.674999999999997,
       "logo_url": "https://g.espncdn.com/s/ffllm/logos/CoachHerm-ChipWass/edwards-14.svg",
       "division_id": 0,
       "division_name": "ZLPII",
@@ -872,8 +872,8 @@
         {
           "week": 12,
           "opponent_id": 5,
-          "score": 0.0,
-          "outcome": "U"
+          "score": 124.56,
+          "outcome": "L"
         },
         {
           "week": 13,
@@ -901,14 +901,14 @@
           "display_name": "billytes37"
         }
       ],
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
       "ties": 0,
-      "points_for": 1359.94,
-      "points_against": 1366.68,
+      "points_for": 1549.4,
+      "points_against": 1487.44,
       "standing": 3,
       "final_standing": 0,
-      "playoff_pct": 88.44999999999999,
+      "playoff_pct": 100.0,
       "logo_url": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/17cdc620-a61d-11f1-bc05-dd37ff031f6c",
       "division_id": 0,
       "division_name": "ZLPII",
@@ -982,8 +982,8 @@
         {
           "week": 12,
           "opponent_id": 2,
-          "score": 0.0,
-          "outcome": "U"
+          "score": 189.46,
+          "outcome": "W"
         },
         {
           "week": 13,
@@ -1011,14 +1011,14 @@
           "display_name": "Cl4y"
         }
       ],
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
       "ties": 0,
-      "points_for": 1569.9,
-      "points_against": 1376.98,
+      "points_for": 1682.74,
+      "points_against": 1488.14,
       "standing": 1,
       "final_standing": 0,
-      "playoff_pct": 96.875,
+      "playoff_pct": 100.0,
       "logo_url": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/dfae8ac0-af92-11f1-99a7-6332d6932d0f",
       "division_id": 0,
       "division_name": "ZLPII",
@@ -1092,8 +1092,8 @@
         {
           "week": 12,
           "opponent_id": 6,
-          "score": 0.0,
-          "outcome": "U"
+          "score": 112.84,
+          "outcome": "W"
         },
         {
           "week": 13,
@@ -1612,40 +1612,40 @@
         {
           "home_team_id": 7,
           "away_team_id": 4,
-          "home_score": 0.0,
-          "away_score": 0.0,
+          "home_score": 187.66,
+          "away_score": 132.76,
           "is_playoff": false,
           "matchup_type": "NONE"
         },
         {
           "home_team_id": 8,
           "away_team_id": 5,
-          "home_score": 0.0,
-          "away_score": 0.0,
+          "home_score": 124.56,
+          "away_score": 129.74,
           "is_playoff": false,
           "matchup_type": "NONE"
         },
         {
           "home_team_id": 10,
           "away_team_id": 6,
-          "home_score": 0.0,
-          "away_score": 0.0,
+          "home_score": 112.84,
+          "away_score": 111.16,
           "is_playoff": false,
           "matchup_type": "NONE"
         },
         {
           "home_team_id": 1,
           "away_team_id": 3,
-          "home_score": 0.0,
-          "away_score": 0.0,
+          "home_score": 142.76,
+          "away_score": 87.54,
           "is_playoff": false,
           "matchup_type": "NONE"
         },
         {
           "home_team_id": 9,
           "away_team_id": 2,
-          "home_score": 0.0,
-          "away_score": 0.0,
+          "home_score": 189.46,
+          "away_score": 120.76,
           "is_playoff": false,
           "matchup_type": "NONE"
         }
@@ -3932,7 +3932,7 @@
       "pick": 9,
       "team_id": 9,
       "player_id": 4360698,
-      "player_name": "Joe Milton",
+      "player_name": "Joe Milton III",
       "position": "QB",
       "pro_team": "None",
       "season_points": 0.0,
